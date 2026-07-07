@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bro Code</title>
+    <meta thhp-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation Bar with Search Box</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style2.css" />
+    <!-- Unicons CSS -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <nav class="nav">
+        <a href="index.html" class="nav__link ">
+            <i class="material-icons nav__icon">home</i>
+            <span class="nav__text">ماڵەوە</span>
+          </a>
+          <a href="abot.html" class="nav__link ">
+            <i class="material-icons nav__icon">person</i>
+            <span class="nav__text">دەربارەی من</span>
+          </a>
+          <a href="Contact form to email" class="nav__link ">
+            <i class="material-icons nav__icon">devices</i>
+            <span class="nav__text">ناردنی کتێب</span>
+          </a>
+          <a href="abot2.html" class="nav__link ">
+            <i class="material-icons nav__icon">lock</i>
+            <span class="nav__text">دەربارەی بەرنامە</span>
+          </a>
+    </nav>
+  </body>
+      
+<div class="search-container">
+    <input type="text" id="search-input" placeholder="ناوی کتێب بنووسە بۆ گەڕان..." onkeyup="searchBooks()">
+</div>
+
+    <div class="gallery">
+        <a target="_blank" href="   https://drive.google.com/file/d/1ap_YPO_rbrWTH0wgRbzRhw5PgbjAFbo3/view?usp=sharing    ">
+            <img src="https://i.postimg.cc/DZDCXsp2/ccc100.webp
+" alt="salad">
+        </a>
+        <div class="description">  بەهلوول   </div>
+    </div>
+
+    <div class="gallery">
+        <a target="_blank" href="  https://drive.google.com/file/d/1abHHxg1gbT3ondaWPnCBuKIX3sFBEnKJ/view?usp=sharing     ">
+            <img src="https://i.postimg.cc/TwSkDmNY/ccc101.webp
+" alt="salad">
+        </a>
+        <div class="description"> پەروەردە    </div>
+    </div>
+
+    <div class="gallery">
+        <a target="_blank" href="   https://drive.google.com/file/d/1aTMKAlzPNTEVPctGRbHyKPj8Ts4vqnc3/view?usp=sharing    ">
+            <img src="https://i.postimg.cc/yd5fZ9p1/ccc102.webp
+" alt="salad">
+        </a>
+        <div class="description">  کۆمەڵناسی   </div>
+    </div>
+
+    <div class="gallery">
+        <a target="_blank" href="   https://drive.google.com/file/d/1aR1l6jM13gHy7gIIUHT9plW6apSKhUXQ/view?usp=sharing    ">
+            <img src="https://i.postimg.cc/9MSx7TgQ/ccc103.webp
+" alt="salad">
+        </a>
+        <div class="description"> لۆژیکی ین    </div>
+    </div>
+
+    <div class="gallery">
+        <a target="_blank" href="   https://drive.google.com/file/d/1af83Q_5a8-lRmvrhyV3fjM2BlRx203MJ/view?usp=sharing    ">
+            <img src="https://i.postimg.cc/tTfrxPvJ/ccc104.webp
+" alt="salad">
+        </a>
+        <div class="description">  تۆمی لێکۆڵەر   </div>
+    </div>
+
+    <div class="gallery">
+        <a target="_blank" href="    https://drive.google.com/file/d/1aPlokgLdVztNC0Iy4dhb22V9j-8MbzTk/view?usp=sharing   ">
+            <img src="https://i.postimg.cc/V6T7CMZN/ccc105.webp
+" alt="salad">
+        </a>
+        <div class="description">   کۆماری ئێران  </div>
+    </div>
+
+    <div class="gallery">
+        <a target="_blank" href="    https://drive.google.com/file/d/1aqvKjO7d-gvAPgS0-xbRGspZU4n8wtVR/view?usp=sharing   ">
+            <img src="https://i.postimg.cc/RF8PHfpF/ccc106.webp
+" alt="salad">
+        </a>
+        <div class="description">   کۆمەڵناسی  </div>
+    </div>
+
+ 
+    <script>
+    function searchBooks() {
+        let input = document.getElementById('search-input').value.toLowerCase();
+        let books = document.getElementsByClassName('gallery');
+
+        for (let i = 0; i < books.length; i++) {
+            let title = books[i].getElementsByClassName('description')[0].innerText;
+            
+            if (title.toLowerCase().includes(input)) {
+                books[i].style.display = ""; 
+            } else {
+                books[i].style.display = "none"; 
+            }
+        }
+    }
+    </script>
+
+
+</body>
+</html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bro Code</title>
+    <meta thhp-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Navigation Bar with Search Box</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style2.css" />
+    <!-- Unicons CSS -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <nav class="nav">
+        <a href="index.html" class="nav__link ">
+            <i class="material-icons nav__icon">home</i>
+            <span class="nav__text">ماڵەوە</span>
+          </a>
+          <a href="abot.html" class="nav__link ">
+            <i class="material-icons nav__icon">person</i>
+            <span class="nav__text">دەربارەی من</span>
+          </a>
+          <a href="Contact form to email" class="nav__link ">
+            <i class="material-icons nav__icon">devices</i>
+            <span class="nav__text">ناردنی کتێب</span>
+          </a>
+          <a href="abot2.html" class="nav__link ">
+            <i class="material-icons nav__icon">lock</i>
+            <span class="nav__text">دەربارەی بەرنامە</span>
+          </a>
+    </nav>
+  </body>
+      
+<div class="search-container">
+    <input type="text" id="search-input" placeholder="ناوی کتێب بنووسە بۆ گەڕان..." onkeyup="searchBooks()">
+</div>
+
+    <div class="gallery">
+        <a target="_blank" href="page9.html">
+            <img src="https://i.postimg.cc/x8FVbHnF/mamlakat.webp
+" alt="salad">
+        </a>
+        <div class="description">   مەملەکەتی عشق</div>
+    </div>
+
+  
+    <div class="gallery">
+      <a target="_blank" href="page10.html">
+          <img src="https://i.postimg.cc/yxrCS97z/z999.webp
+" alt="salad">
+      </a>
+      <div class="description">  هەزارویەک شەوە  </div>
+  </div>
+
+
+  
+  <div class="gallery">
+    <a target="_blank" href="  https://drive.google.com/file/d/1M6A04WEjo3k4aZsGq1ptZUI3Cno5mk4D/view?usp=sharing ">
+        <img src="https://i.postimg.cc/FznXJchv/x300.webp
+" alt="salad">
+    </a>
+    <div class="description">  مەملەکەتی شەیتان ١   </div>
+</div>
+
+
+<div class="gallery">
+  <a target="_blank" href="page11.html">
+      <img src="https://i.postimg.cc/4yFRhts2/hbashe2.webp
+" alt="salad">
+  </a>
+  <div class="description">  مەملەکەتی شەیتان ٢   </div>
+</div>
+
+
+<div class="gallery">
+  <a target="_blank" href="page12.html">
+      <img src="https://i.postimg.cc/90NHqTC1/hbashe3.webp
+" alt="salad">
+  </a>
+  <div class="description">  مەملەکەتی شەیتان ٣   </div>
+</div>
+
+
+<div class="gallery">
+  <a target="_blank" href="page13.html">
+      <img src="https://i.postimg.cc/hv3R7xc2/hbashe4.webp
+" alt="salad">
+  </a>
+  <div class="description">  مەملەکەتی شەیتان ٤   </div>
+</div>
+
+
+<div class="gallery">
+  <a target="_blank" href="  https://drive.google.com/file/d/1OIya6f4IMk3oOdjICMLT6p1h3lFS39xW/view?usp=sharing ">
+      <img src="https://i.postimg.cc/2y5f6TRt/gelaa.webp
+" alt="salad">
+  </a>
+  <div class="description">    گێلە پیاو   </div>
+</div>
+
+<div class="gallery">
+  <a target="_blank" href="page14.html">
+      <img src="https://i.postimg.cc/vTSw69bk/shexxx.webp
+" alt="salad">
+  </a>
+  <div class="description">     شێخ سەعیدی پیران   </div>
+</div>
+
+
+    <script>
+    function searchBooks() {
+        let input = document.getElementById('search-input').value.toLowerCase();
+        let books = document.getElementsByClassName('gallery');
+
+        for (let i = 0; i < books.length; i++) {
+            let title = books[i].getElementsByClassName('description')[0].innerText;
+            
+            if (title.toLowerCase().includes(input)) {
+                books[i].style.display = ""; 
+            } else {
+                books[i].style.display = "none"; 
+            }
+        }
+    }
+    </script>
+
+</body>
+</html>
